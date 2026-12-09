@@ -1,0 +1,13 @@
+# AutoCAD backups and lock files
+*.bak
+*.dwl
+*.dwl2
+*.sv$
+*.ac$
+*.err
+plot.log
+
+# OS clutter
+Thumbs.db
+Desktop.ini
+.DS_Store
